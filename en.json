@@ -1081,6 +1081,8 @@
     "NOTIFICATION_SETTINGS": "Notification Settings",
     "NOTIFICATION_SOUNDS": "Notification Sounds",
     "NOTIFICATION_SOUNDS_DESC": "Turn each notification sound on or off",
+    "SOUND_PACK": "Sound pack",
+    "SOUND_PACK_DESC": "The style of notification sounds. Call sounds are the same in both packs.",
     "NOT_SPECIFIED": "Not specified",
     "NO_AUDIT_RECORDS": "No audit records found.",
     "NO_BANNED_USERS": "Great, no banned users found.",

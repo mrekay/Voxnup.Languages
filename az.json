@@ -760,6 +760,8 @@
     "NOTIFICATION_SETTINGS": "Bildiriş Parametrləri",
     "NOTIFICATION_SOUNDS": "Bildiriş Səsləri",
     "NOTIFICATION_SOUNDS_DESC": "Hər bir bildiriş səsini aç və ya bağla",
+    "SOUND_PACK": "Səs paketi",
+    "SOUND_PACK_DESC": "Bildiriş səslərinin üslubu. Zəng səsləri hər iki paketdə eynidir.",
     "NOT_SPECIFIED": "Göstərilməyib",
     "NO_AUDIT_RECORDS": "Audit qeydi tapılmadı.",
     "NO_BANNED_USERS": "Çox gözəl, bloklanmış istifadəçi tapılmadı.",

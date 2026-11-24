@@ -760,6 +760,8 @@
     "NOTIFICATION_SETTINGS": "Benachrichtigungseinstellungen",
     "NOTIFICATION_SOUNDS": "Benachrichtigungstöne",
     "NOTIFICATION_SOUNDS_DESC": "Schalte jeden Benachrichtigungston ein oder aus",
+    "SOUND_PACK": "Soundpaket",
+    "SOUND_PACK_DESC": "Der Stil der Benachrichtigungstöne. Anruftöne sind in beiden Paketen gleich.",
     "NOT_SPECIFIED": "Nicht angegeben",
     "NO_AUDIT_RECORDS": "Keine Audit-Einträge gefunden.",
     "NO_BANNED_USERS": "Super, keine gebannten Benutzer gefunden.",

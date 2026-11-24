@@ -1081,6 +1081,8 @@
     "NOTIFICATION_SETTINGS": "Bildirim Ayarları",
     "NOTIFICATION_SOUNDS": "Bildirim Sesleri",
     "NOTIFICATION_SOUNDS_DESC": "Her bir bildirim sesini aç veya kapat",
+    "SOUND_PACK": "Ses paketi",
+    "SOUND_PACK_DESC": "Bildirim seslerinin tarzı. Arama sesleri iki pakette de aynıdır.",
     "NOT_SPECIFIED": "Belirtilmemiş",
     "NO_AUDIT_RECORDS": "Denetim kaydı bulunamadı.",
     "NO_BANNED_USERS": "Çok güzel, yasaklanmış kullanıcı bulunamadı.",
