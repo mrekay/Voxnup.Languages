@@ -75,6 +75,7 @@
     "BLOCKED_FRIENDS_LIST": "Burada engellenen arkadaşlarınız listelenecek.",
     "SEARCH_FRIENDS": "Arkadaşlarını Ara",
     "LOADING": "Yükleniyor...",
+    "LOADER_DID_YOU_KNOW": "Biliyor muydun?",
     "NO_CHAT_ROOM": "Sohbet odası yok",
     "STUCK_NO_CHAT_ROOM": "Arafta kaldın. Bu kanalda sohbet odası yok veya herhangi bir sohbet odasını görüntülemeye yetkin yok.",
     "BLOCK_USER": "<span class='vxc-bum-unt'></span> kullanıcısını engelle?",

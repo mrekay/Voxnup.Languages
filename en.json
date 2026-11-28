@@ -75,6 +75,7 @@
     "BLOCKED_FRIENDS_LIST": "Blocked friends will be listed here.",
     "SEARCH_FRIENDS": "Search Friends",
     "LOADING": "Loading...",
+    "LOADER_DID_YOU_KNOW": "Did you know?",
     "NO_CHAT_ROOM": "No chat room",
     "STUCK_NO_CHAT_ROOM": "You are stuck. There is no chat room in this channel or you do not have permission to view any chat rooms.",
     "BLOCK_USER": "Block user <span class='vxc-bum-unt'></span>?",

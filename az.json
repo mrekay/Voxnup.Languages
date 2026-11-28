@@ -72,6 +72,7 @@
     "BLOCKED_FRIENDS_LIST": "Bloklanmış dostların burada göstəriləcək.",
     "SEARCH_FRIENDS": "Dostlarını Axtar",
     "LOADING": "Yüklənir...",
+    "LOADER_DID_YOU_KNOW": "Bilirdinizmi?",
     "NO_CHAT_ROOM": "Söhbət otağı yoxdur",
     "STUCK_NO_CHAT_ROOM": "Boşluqda qaldın. Bu kanalda söhbət otağı yoxdur və ya heç bir söhbət otağına baxmaq üçün icazən yoxdur.",
     "BLOCK_USER": "<span class='vxc-bum-unt'></span> istifadəçisini blokla?",
