@@ -1927,6 +1927,7 @@
     "POLICY_L3_1": "<li><strong>Oturum çerezi:</strong> giriş yapmış kullanıcının oturumunu sürdürür.</li><li><strong>Dil tercihi çerezi:</strong> seçtiğiniz arayüz dilini 1 yıl boyunca hatırlar.</li><li><strong>Sosyal giriş güvenlik çerezi:</strong> Apple, Microsoft veya Facebook ile giriş sırasında, sahte giriş isteklerini engellemek amacıyla en fazla 10 dakika tutulur.</li><li><strong>Çerez tercihi çerezi:</strong> reklam çerezlerine onay verip vermediğinizi 1 yıl boyunca hatırlar.</li>",
     "POLICY_P3_2": "3.2. Uygulamanın kendisinde (giriş yapıldıktan sonraki ekranlar) reklam, profilleme veya üçüncü taraf analitik çerezi kullanılmaz. Herkese açık tanıtım sayfalarında (ana sayfa, keşfet, blog, destek) ve kayıt ile davet sayfalarında, reklam kampanyalarından gelen kayıtları ölçmek amacıyla <strong>Google Tag Manager ve Google Ads dönüşüm etiketi</strong> kullanılır. Bu etiketler <strong>yalnızca çerez bandında onay vermeniz hâlinde</strong> yüklenir; onay vermezseniz hiç yüklenmez. Yüklendiklerinde Google’ın çerezlerini ayarlayabilir ve kayıt olayını Google’a bildirir. Tercihinizi istediğiniz zaman <a href=\"/support?cerez-tercihleri\">çerez tercihleri</a> bağlantısından değiştirebilirsiniz. Sosyal giriş düğmeleri kullanıldığında ilgili sağlayıcı (ör. Google) kendi sitesinde kendi çerezlerini kullanabilir.",
     "POLICY_P3_3": "3.3. Çerezler tarayıcı ayarlarından silinebilir veya engellenebilir. Zorunlu çerezlerin engellenmesi halinde Platformda oturum açılamaz.",
+    "POLICY_P3_4": "3.4. Kampanya bağlantısıyla (ör. <code>utm_source</code>, <code>src</code> parametreleri ya da <code>/r/</code> kısa bağlantısı) veya başka bir siteden gelen ziyaretçilerde, hangi kampanyanın kayıt getirdiğini kendi sistemimizde saymak için birinci taraf <strong>kayıt kaynağı çerezi</strong> (<code>vx_src</code>, 30 gün) kullanılır. Yalnız kampanya etiketini, gelinen sitenin alan adını ve ilk açılan sayfanın yolunu taşır; IP adresi veya kimlik bilgisi içermez, reklam için kullanılmaz ve üçüncü taraflarla paylaşılmaz.",
     "POLICY_P4_1": "4.1. KVKK’nın 11. maddesi uyarınca her kullanıcı; kişisel verisinin işlenip işlenmediğini öğrenme, işlenmişse buna ilişkin bilgi talep etme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, eksik veya yanlış işlenmiş verinin düzeltilmesini isteme, verinin silinmesini veya yok edilmesini isteme, yapılan işlemlerin üçüncü kişilere bildirilmesini isteme, münhasıran otomatik sistemlerle analiz edilmesi suretiyle aleyhine bir sonuç doğmasına itiraz etme ve verinin kanuna aykırı işlenmesi sebebiyle zararının giderilmesini talep etme haklarına sahiptir.",
     "POLICY_P4_2": "4.2. Avrupa Birliği’nde ikamet eden kullanıcılar, Genel Veri Koruma Tüzüğü (GDPR) kapsamında ayrıca verilerine erişim, düzeltme, silinme, işlemenin kısıtlanması, işlemeye itiraz ve veri taşınabilirliği haklarına sahiptir.",
     "POLICY_P4_3": "4.3. Bu haklara ilişkin başvurular, hesabın kayıtlı olduğu e-posta adresinden <a href=\"mailto:support@voxnup.com\">support@voxnup.com</a> adresine iletilir ve <strong>en geç 30 gün</strong> içinde sonuçlandırılır.",
@@ -3012,6 +3013,13 @@
     "RR_UNAVAILABLE": "Bu tepkinin rolü şu an verilemiyor.",
     "AUDIT_RR_ASSIGNED": "%s tepkiyle %s rolünü aldı",
     "AUDIT_RR_REMOVED": "%s tepkiyi geri çekti, %s rolü alındı",
-    "AUDIT_RR_UPDATED": "%s, %s odasındaki tepki rollerini değiştirdi"
+    "AUDIT_RR_UPDATED": "%s, %s odasındaki tepki rollerini değiştirdi",
+    "AUTH_INVITE_OR_GUEST": "ya da sadece adınla misafir olarak katıl",
+    "CLAIM_SOCIAL_WITH": "%s ile kaydet",
+    "CLAIM_LEAD_SOCIAL": "Hesabını kaydet; böylece başka cihazlardan da girebilir, arkadaş ekleyebilir ve grup kurabilirsin.",
+    "CLAIM_SOCIAL_DONE_TITLE": "Hesabın kaydedildi",
+    "CLAIM_SOCIAL_DONE_TEXT": "Kullanıcı adın @%s. Bundan sonra %s ile her cihazdan giriş yapabilirsin.",
+    "CLAIM_SOCIAL_LINKED_OTHER": "Bu %s hesabı zaten başka bir Voxnup hesabına bağlı. Bu misafir hesabı kaydetmek için başka bir hesap ya da e-posta kullan.",
+    "CLAIM_SOCIAL_EMAIL_TAKEN": "%s adresiyle zaten bir Voxnup hesabı var. Bu misafir hesabı kaydetmek için başka bir hesap ya da e-posta kullan."
   }
 ]

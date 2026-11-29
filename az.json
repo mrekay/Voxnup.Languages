@@ -1463,6 +1463,7 @@
     "POLICY_L3_1": "<li><strong>Session cookie:</strong> maintains the signed-in user’s session.</li><li><strong>Language preference cookie:</strong> remembers your chosen interface language for 1 year.</li><li><strong>Social sign-in security cookie:</strong> kept for at most 10 minutes while signing in with Apple, Microsoft or Facebook, to block forged sign-in requests.</li><li><strong>Cookie preference cookie:</strong> remembers for 1 year whether you consented to advertising cookies.</li>",
     "POLICY_P3_2": "3.2. The app itself (the screens after you sign in) uses no advertising, profiling or third-party analytics cookies. On public marketing pages (home, discover, blog, support) and on the sign-up and invite pages, <strong>Google Tag Manager and the Google Ads conversion tag</strong> are used to measure sign-ups coming from ad campaigns. These tags are loaded <strong>only if you give consent in the cookie banner</strong>; if you don’t, they are not loaded at all. Once loaded, they may set Google cookies and report the sign-up event to Google. You can change your choice at any time via the <a href=\"/support?cerez-tercihleri\">cookie preferences</a> link. When you use a social sign-in button, the provider (e.g. Google) may use its own cookies on its own site.",
     "POLICY_P3_3": "3.3. Cookies may be deleted or blocked through your browser settings. If strictly necessary cookies are blocked, you will not be able to sign in to the Platform.",
+    "POLICY_P3_4": "3.4. When you arrive through a campaign link (e.g. <code>utm_source</code> or <code>src</code> parameters, or a <code>/r/</code> short link) or from another website, a first-party <strong>sign-up source cookie</strong> (<code>vx_src</code>, 30 days) is used to count, in our own system, which campaign brought the sign-up. It holds only the campaign tag, the referring site's domain name and the path of the first page opened; it contains no IP address or identity data, is not used for advertising and is not shared with third parties.",
     "POLICY_P4_1": "4.1. Pursuant to Article 11 of the KVKK, every user has the right to: learn whether their personal data is being processed; request information if it has been processed; learn the purpose of processing and whether the data is used in accordance with that purpose; request rectification of incomplete or inaccurate data; request erasure or destruction of the data; request that these actions be notified to third parties; object to an adverse outcome arising from analysis carried out solely by automated systems; and claim compensation for damage arising from unlawful processing.",
     "POLICY_P4_2": "4.2. Users residing in the European Union additionally have the rights of access, rectification, erasure, restriction of processing, objection to processing and data portability under the General Data Protection Regulation (GDPR).",
     "POLICY_P4_3": "4.3. Requests concerning these rights must be sent from the e-mail address registered to the account to <a href=\"mailto:support@voxnup.com\">support@voxnup.com</a> and are concluded <strong>within 30 days at the latest</strong>.",
@@ -1878,6 +1879,13 @@
     "RR_UNAVAILABLE": "Bu reaksiyanın rolu hazırda verilə bilməz.",
     "AUDIT_RR_ASSIGNED": "%s reaksiya ilə %s rolunu aldı",
     "AUDIT_RR_REMOVED": "%s reaksiyanı geri götürdü, %s rolu alındı",
-    "AUDIT_RR_UPDATED": "%s, %s otağındakı reaksiya rollarını dəyişdi"
+    "AUDIT_RR_UPDATED": "%s, %s otağındakı reaksiya rollarını dəyişdi",
+    "AUTH_INVITE_OR_GUEST": "və ya sadəcə adınla qonaq kimi qoşul",
+    "CLAIM_SOCIAL_WITH": "%s ilə yadda saxla",
+    "CLAIM_LEAD_SOCIAL": "Hesabını yadda saxla ki, başqa cihazlardan da daxil ola, dost əlavə edə və qrup yarada biləsən.",
+    "CLAIM_SOCIAL_DONE_TITLE": "Hesabın yadda saxlanıldı",
+    "CLAIM_SOCIAL_DONE_TEXT": "İstifadəçi adın @%s. Bundan sonra istənilən cihazdan %s ilə daxil ola bilərsən.",
+    "CLAIM_SOCIAL_LINKED_OTHER": "Bu %s hesabı artıq başqa Voxnup hesabına bağlıdır. Bu qonaq hesabını saxlamaq üçün başqa hesab və ya e-poçt istifadə et.",
+    "CLAIM_SOCIAL_EMAIL_TAKEN": "%s ünvanı ilə artıq Voxnup hesabı var. Bu qonaq hesabını saxlamaq üçün başqa hesab və ya e-poçt istifadə et."
   }
 ]
