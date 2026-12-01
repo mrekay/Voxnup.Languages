@@ -2292,6 +2292,8 @@
     "SOUNDBOARD_HINT": "Odadaki herkes duyar",
     "GRID_VIEW": "Izgara görünümü",
     "FOCUS_VIEW": "Odak görünümü",
+    "THEATER_VIEW": "Sinema modu (Esc ile çık)",
+    "THEATER_NO_SCREEN": "Odaklanacak ekran paylaşımı ya da görüntü yok",
     "USER_VOLUME_OF": "%s ses düzeyi",
     "VOICE_PUBLISH_FAILED": "Ses yayını başlatılamadı.",
     "CALL": "Arama",

@@ -2292,6 +2292,8 @@
     "SOUNDBOARD_HINT": "Everyone in the room hears it",
     "GRID_VIEW": "Grid view",
     "FOCUS_VIEW": "Focus view",
+    "THEATER_VIEW": "Theater mode (Esc to exit)",
+    "THEATER_NO_SCREEN": "No screen share or video to focus on",
     "USER_VOLUME_OF": "%s volume",
     "VOICE_PUBLISH_FAILED": "Couldn't start your voice stream.",
     "CALL": "Call",
