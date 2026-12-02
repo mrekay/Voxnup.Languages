@@ -3027,6 +3027,9 @@
     "CLAIM_SOCIAL_DONE_TITLE": "Your account is saved",
     "CLAIM_SOCIAL_DONE_TEXT": "Your username is @%s. From now on you can sign in with %s on any device.",
     "CLAIM_SOCIAL_LINKED_OTHER": "This %s account is already linked to another Voxnup account. To save this guest account, use a different account or your email.",
-    "CLAIM_SOCIAL_EMAIL_TAKEN": "A Voxnup account with %s already exists. To save this guest account, use a different account or email."
+    "CLAIM_SOCIAL_EMAIL_TAKEN": "A Voxnup account with %s already exists. To save this guest account, use a different account or email.",
+    "AUTH_INVITE_EMAIL_SIGNUP": "Sign up with email",
+    "AUTH_INVITE_GUEST_OPEN": "Join as a guest without an account",
+    "AUTH_INVITE_GUEST_JOIN": "Join as guest"
   }
 ]

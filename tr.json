@@ -3027,6 +3027,9 @@
     "CLAIM_SOCIAL_DONE_TITLE": "Hesabın kaydedildi",
     "CLAIM_SOCIAL_DONE_TEXT": "Kullanıcı adın @%s. Bundan sonra %s ile her cihazdan giriş yapabilirsin.",
     "CLAIM_SOCIAL_LINKED_OTHER": "Bu %s hesabı zaten başka bir Voxnup hesabına bağlı. Bu misafir hesabı kaydetmek için başka bir hesap ya da e-posta kullan.",
-    "CLAIM_SOCIAL_EMAIL_TAKEN": "%s adresiyle zaten bir Voxnup hesabı var. Bu misafir hesabı kaydetmek için başka bir hesap ya da e-posta kullan."
+    "CLAIM_SOCIAL_EMAIL_TAKEN": "%s adresiyle zaten bir Voxnup hesabı var. Bu misafir hesabı kaydetmek için başka bir hesap ya da e-posta kullan.",
+    "AUTH_INVITE_EMAIL_SIGNUP": "E-postayla hesap oluştur",
+    "AUTH_INVITE_GUEST_OPEN": "Hesap açmadan misafir olarak katıl",
+    "AUTH_INVITE_GUEST_JOIN": "Misafir olarak katıl"
   }
 ]
