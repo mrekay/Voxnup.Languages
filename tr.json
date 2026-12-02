@@ -2609,6 +2609,8 @@
     "CS_AGE_1W": "1 hafta",
     "POST_WAIT_ACCOUNT": "Bu kanalda yazmak için hesabının biraz daha eskimesi gerekiyor. %s sonra yazabilirsin.",
     "POST_WAIT_MEMBER": "Bu kanalda yazmak için bir süre üye olman gerekiyor. %s sonra yazabilirsin.",
+    "POST_WAIT_BARRIER_MEMBER": "Yeni üyeler hemen yazamaz. Yazabilmene %s kaldı.",
+    "POST_WAIT_BARRIER_ACCOUNT": "Hesabın çok yeni. Bu kanalda yazabilmene %s kaldı.",
     "DURATION_DAYS": "%s gün",
     "GAMES_SINGLE": "Tek oyunculu oyunlar",
     "GAMES_MULTI": "Çok oyunculu oyunlar",

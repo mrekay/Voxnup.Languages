@@ -2609,6 +2609,8 @@
     "CS_AGE_1W": "1 week",
     "POST_WAIT_ACCOUNT": "Your account needs to be a bit older to post in this channel. You can post in %s.",
     "POST_WAIT_MEMBER": "You need to be a member a little longer to post in this channel. You can post in %s.",
+    "POST_WAIT_BARRIER_MEMBER": "New members can't post right away. You can post in %s.",
+    "POST_WAIT_BARRIER_ACCOUNT": "Your account is too new. You can post in this channel in %s.",
     "DURATION_DAYS": "%s days",
     "GAMES_SINGLE": "Single-player games",
     "GAMES_MULTI": "Multiplayer games",
