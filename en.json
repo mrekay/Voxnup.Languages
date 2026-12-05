@@ -2706,7 +2706,7 @@
     "GAMES_NONE_YET_SELF": "No games played yet. Start one from the 🎮 button in a voice room.",
     "GAMES_TITLE": "Games",
     "GAMES_SUB": "Play a hand on stage while you keep talking.",
-    "GAMES_NOTE": "Multiplayer games are experimental. Whoever opens the table starts it; people in the room take the empty seats and bots fill the rest.",
+    "GAMES_NOTE": "Whoever opens the table starts it; people in the room take the empty seats and bots fill the rest.",
     "GAME_YEDILI": "Pis Yedili",
     "GAME_YEDILI_DESC": "2–4 players. First to empty their hand wins; 7 makes the next player draw, 8 skips, Jack picks the suit. Bots fill empty seats.",
     "GAME_PISTI": "Pişti",

@@ -2706,7 +2706,7 @@
     "GAMES_NONE_YET_SELF": "Henüz oyun oynanmadı. Sesli odada 🎮 düğmesinden başlayabilirsin.",
     "GAMES_TITLE": "Oyunlar",
     "GAMES_SUB": "Sesli sohbet sürerken sahnede bir el oyna.",
-    "GAMES_NOTE": "Çok oyunculu oyunlar deneysel. Masayı açan başlatır; odadakiler boş koltuklara oturur, kalanlara bot geçer.",
+    "GAMES_NOTE": "Masayı açan başlatır; odadakiler boş koltuklara oturur, kalanlara bot geçer.",
     "GAME_YEDILI": "Pis Yedili",
     "GAME_YEDILI_DESC": "2–4 kişi. Elini ilk bitiren kazanır; 7 çektirir, 8 atlatır, Vale renk seçtirir. Boş koltuklara bot geçer.",
     "GAME_PISTI": "Pişti",
