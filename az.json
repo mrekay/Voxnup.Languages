@@ -1913,6 +1913,10 @@
     "BOTCOMP_OPT_NUMBER": "%s rəqəm olmalıdır.",
     "BOTCOMP_TYPE_MENTIONABLE": "istifadəçi və ya rol",
     "BOTCOMP_TYPE_ATTACHMENT": "fayl",
-    "BOTCOMP_BOT_OFFLINE": "%s hazırda oflayndır."
+    "BOTCOMP_BOT_OFFLINE": "%s hazırda oflayndır.",
+    "BOTCOMP_APPS": "Tətbiqlər",
+    "BOTCOMP_APPS_NONE": "Tətbiq yoxdur",
+    "BOTCOMP_AC_LOADING": "Təkliflər yüklənir…",
+    "BOTCOMP_AC_EMPTY": "Təklif yoxdur, yazmağa davam edə bilərsən"
   }
 ]

@@ -3057,6 +3057,10 @@
     "BOTCOMP_OPT_NUMBER": "%s must be a number.",
     "BOTCOMP_TYPE_MENTIONABLE": "user or role",
     "BOTCOMP_TYPE_ATTACHMENT": "file",
-    "BOTCOMP_BOT_OFFLINE": "%s is offline right now."
+    "BOTCOMP_BOT_OFFLINE": "%s is offline right now.",
+    "BOTCOMP_APPS": "Apps",
+    "BOTCOMP_APPS_NONE": "No apps",
+    "BOTCOMP_AC_LOADING": "Loading suggestions…",
+    "BOTCOMP_AC_EMPTY": "No suggestions, you can keep typing"
   }
 ]

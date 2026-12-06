@@ -1913,6 +1913,10 @@
     "BOTCOMP_OPT_NUMBER": "%s должно быть числом.",
     "BOTCOMP_TYPE_MENTIONABLE": "пользователь или роль",
     "BOTCOMP_TYPE_ATTACHMENT": "файл",
-    "BOTCOMP_BOT_OFFLINE": "%s сейчас не в сети."
+    "BOTCOMP_BOT_OFFLINE": "%s сейчас не в сети.",
+    "BOTCOMP_APPS": "Приложения",
+    "BOTCOMP_APPS_NONE": "Нет приложений",
+    "BOTCOMP_AC_LOADING": "Загрузка подсказок…",
+    "BOTCOMP_AC_EMPTY": "Подсказок нет, можно продолжать ввод"
   }
 ]

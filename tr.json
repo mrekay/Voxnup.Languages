@@ -3057,6 +3057,10 @@
     "BOTCOMP_OPT_NUMBER": "%s bir sayı olmalı.",
     "BOTCOMP_TYPE_MENTIONABLE": "kullanıcı ya da rol",
     "BOTCOMP_TYPE_ATTACHMENT": "dosya",
-    "BOTCOMP_BOT_OFFLINE": "%s şu an çevrim dışı."
+    "BOTCOMP_BOT_OFFLINE": "%s şu an çevrim dışı.",
+    "BOTCOMP_APPS": "Uygulamalar",
+    "BOTCOMP_APPS_NONE": "Uygulama yok",
+    "BOTCOMP_AC_LOADING": "Öneriler yükleniyor…",
+    "BOTCOMP_AC_EMPTY": "Öneri yok, yazmaya devam edebilirsin"
   }
 ]

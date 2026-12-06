@@ -1913,6 +1913,10 @@
     "BOTCOMP_OPT_NUMBER": "%s muss eine Zahl sein.",
     "BOTCOMP_TYPE_MENTIONABLE": "Benutzer oder Rolle",
     "BOTCOMP_TYPE_ATTACHMENT": "Datei",
-    "BOTCOMP_BOT_OFFLINE": "%s ist gerade offline."
+    "BOTCOMP_BOT_OFFLINE": "%s ist gerade offline.",
+    "BOTCOMP_APPS": "Apps",
+    "BOTCOMP_APPS_NONE": "Keine Apps",
+    "BOTCOMP_AC_LOADING": "Vorschläge werden geladen…",
+    "BOTCOMP_AC_EMPTY": "Keine Vorschläge, du kannst einfach weiterschreiben"
   }
 ]
