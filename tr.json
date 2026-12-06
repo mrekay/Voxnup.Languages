@@ -840,6 +840,7 @@
     "UM_DELETE_MOD": "Mesajı Sil (moderatör)",
     "UM_DELETE_MOD_TEXT": "%s adlı üyenin mesajı herkes için silinecek. Bu işlem denetim kaydına yazılır.",
     "UM_DELETE": "Sil",
+    "CXM_ADD_BOT": "Bot Ekle",
     "UM_COPY_CHANNEL_ID": "Kanal ID'sini Kopyala",
     "UM_OWNER_CANT_LEAVE": "Kurucu kanaldan ayrılamaz",
     "UM_MEMBER_COUNT": "%s üye",

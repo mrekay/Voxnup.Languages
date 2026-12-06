@@ -840,6 +840,7 @@
     "UM_DELETE_MOD": "Delete Message (moderator)",
     "UM_DELETE_MOD_TEXT": "%s's message will be deleted for everyone. This is written to the audit log.",
     "UM_DELETE": "Delete",
+    "CXM_ADD_BOT": "Add Bot",
     "UM_COPY_CHANNEL_ID": "Copy Channel ID",
     "UM_OWNER_CANT_LEAVE": "The owner can't leave the channel",
     "UM_MEMBER_COUNT": "%s members",
